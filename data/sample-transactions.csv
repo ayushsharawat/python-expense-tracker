@@ -1,0 +1,17 @@
+date,description,amount,type
+2026-03-01,Salary Credit March,85000,credit
+2026-03-02,Rent Payment Apartment,22000,debit
+2026-03-03,Swiggy Order,550,debit
+2026-03-03,Uber Ride Office,340,debit
+2026-03-04,Amazon Shopping,1800,debit
+2026-03-05,Electricity Bill,2100,debit
+2026-03-06,Netflix Subscription,649,debit
+2026-03-07,Pharmacy Meds,920,debit
+2026-03-08,LIC Insurance Premium,2600,debit
+2026-03-09,Interest Credit Savings,1250,credit
+2026-03-10,Transfer To Savings,5000,debit
+2026-03-11,Dominos Pizza,430,debit
+2026-03-12,Hospital Consultation,1500,debit
+2026-03-13,Spotify Premium,119,debit
+2026-03-14,Bonus Credit Q1,15000,credit
+2026-03-15,Unknown Merchant XY,300,debit
